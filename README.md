@@ -119,7 +119,18 @@ type before you start.
 
 ---
 
-## Make your own theme
+## Bring your own design
+Don't love the three looks? Describe your own, or give Claude a picture to match. In Claude Code, paste:
+
+> Make a new theme for this fundraiser. Read src/themes/types.ts and copy src/themes/rocket.tsx as a
+> starting point. The vibe: ___ (for example "soccer field at night", "cozy cottage garden",
+> "neon arcade"). Colors I like: ___. My kid loves: ___.
+> Draw an original mascot (no characters, logos or designs I don't own).
+> Show me 2 or 3 options before you build, then switch the page to the one I pick.
+
+You can also attach a screenshot, a mood board or your kid's drawing and say "match this."
+
+## Make your own theme by hand
 1. Copy `src/themes/rocket.tsx` to a new file, like `src/themes/garden.tsx`.
 2. Change the colors, fonts, bar pattern, words and mascot drawing. Each value is explained in
    `src/themes/types.ts`.
