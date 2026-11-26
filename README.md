@@ -150,3 +150,6 @@ capture another theme.
 **Privacy and safety.** Visitors can only add pledges and read the wall. They can't confirm,
 edit or delete gifts, see hidden amounts, or see who the parent is. The setup script checks all
 of this. Hidden amounts still count toward the bar total, and givers are told that.
+
+## License
+MIT. Free to use and change; keep the copyright notice in `LICENSE`.
