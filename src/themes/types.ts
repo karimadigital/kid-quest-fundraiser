@@ -15,41 +15,45 @@ export interface Theme {
   /** Font family names. Load them in src/main.tsx (see the @fontsource imports). */
   fonts: { title: string; label: string; body: string };
 
+  /**
+   * Clean pop layout: a bold color band at the top, a light page below,
+   * white cards with soft shadows.
+   */
   colors: {
-    /** Full CSS background for the page (gradients and patterns welcome). */
-    backdrop: string;
-    /** Solid color behind the page, used for the phone's browser bar. */
-    base: string;
-    /** Text sitting directly on the backdrop. */
-    onBg: string;
-    onBgMuted: string;
-    /** Small pills at the top (countdown, total raised). */
-    chipBg: string;
-    chipBorder: string;
-    /** Big title: first line and second line. */
-    title1: string;
-    title2: string;
-    titleShadow: string;
-    /** Card outlines and text on cards. */
-    ink: string;
-    paper: string;
-    mutedOnPaper: string;
-    /** Main button, unlocked milestones, icon tiles. Text on it uses `ink`. */
+    /** CSS background for the top band (a gradient works well). */
+    band: string;
+    /** Title line 1 and other text on the band. */
+    bandText: string;
+    /** Title line 2 on the band. */
+    bandAccent: string;
+    /** Countdown and total pills on the band. */
+    pill: string;
+    pillText: string;
+    /** The light page behind the cards. */
+    page: string;
+    /** Main text and headings on the page. */
+    text: string;
+    textMuted: string;
+    /** Cards. */
+    card: string;
+    /** Tinted background for small buttons, the "next unlock" box and inputs. */
+    soft: string;
+    /** Hairlines and dashed borders. */
+    line: string;
+    /** Strong brand color: main buttons (white text on it). */
+    primary: string;
+    /** Bright color: icons, unlocked milestones, the mascot's glow. */
     accent: string;
-    /** The biggest give button and the amounts. Text on it is white. */
+    /** Pale version of accent: unlocked-milestone and icon backgrounds. */
+    accentSoft: string;
+    /** Amounts and the "Next unlock" label. */
     hot: string;
-    /** Smaller give buttons, the quote bubble, copy buttons. Text uses `ink`. */
-    sunny: string;
-    /** Total-raised pill and small headings. */
-    highlight: string;
-    /** Dark box for "next unlock" and the video slot. */
-    panel: string;
-    panelText: string;
-    panelAccent: string;
   };
 
   /** CSS background for the filled part of each progress bar. */
   barFill: string;
+  /** CSS background for the empty part of the bar. */
+  barTrack: string;
   /** CSS background for the "pledged, not confirmed yet" part. */
   barPledged: string;
 

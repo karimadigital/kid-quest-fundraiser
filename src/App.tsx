@@ -41,19 +41,23 @@ export default function App() {
       {FUNDRAISER.demoMode && <div className="demo-strip">Preview: the names and gifts on this page are samples.</div>}
 
       <header className="hero">
-        <div className="hud">
-          <span className="hud-chip">
-            <StarIcon className="ico-sm" />
-            {days > 0 ? `${days} ${days === 1 ? "day" : "days"} ${FUNDRAISER.countdownLabel}` : FUNDRAISER.countdownDone}
-          </span>
-          <span className="hud-chip gold">
-            {money(raised)} of {money(goal)}
-          </span>
+        <div className="hero-band">
+          <div className="hero-inner">
+            <div className="hud">
+              <span className="hud-chip">
+                <StarIcon className="ico-sm" />
+                {days > 0 ? `${days} ${days === 1 ? "day" : "days"} ${FUNDRAISER.countdownLabel}` : FUNDRAISER.countdownDone}
+              </span>
+              <span className="hud-chip gold">
+                {money(raised)} of {money(goal)}
+              </span>
+            </div>
+            <h1 className="title">
+              <span className="t-top">{FUNDRAISER.titleTop}</span>
+              <span className="t-bottom">{isThemePreview() ? words.sampleTitle : FUNDRAISER.titleBottom}</span>
+            </h1>
+          </div>
         </div>
-        <h1 className="title">
-          <span className="t-top">{FUNDRAISER.titleTop}</span>
-          <span className="t-bottom">{isThemePreview() ? words.sampleTitle : FUNDRAISER.titleBottom}</span>
-        </h1>
         <Mascot className="mascot" />
         <p className="tagline">{FUNDRAISER.tagline}</p>
         <a className="btn btn-accent" href="#quests">

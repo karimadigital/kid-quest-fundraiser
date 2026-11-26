@@ -23,26 +23,23 @@ export function currentTheme(): Theme {
 export function applyTheme(t: Theme) {
   const c = t.colors;
   const vars: Record<string, string> = {
-    "--backdrop": c.backdrop,
-    "--base": c.base,
-    "--on-bg": c.onBg,
-    "--on-bg-muted": c.onBgMuted,
-    "--chip-bg": c.chipBg,
-    "--chip-border": c.chipBorder,
-    "--title-1": c.title1,
-    "--title-2": c.title2,
-    "--title-shadow": c.titleShadow,
-    "--ink": c.ink,
-    "--paper": c.paper,
-    "--muted-on-paper": c.mutedOnPaper,
+    "--band": c.band,
+    "--band-text": c.bandText,
+    "--band-accent": c.bandAccent,
+    "--pill": c.pill,
+    "--pill-text": c.pillText,
+    "--page": c.page,
+    "--text": c.text,
+    "--text-muted": c.textMuted,
+    "--card": c.card,
+    "--soft": c.soft,
+    "--line": c.line,
+    "--primary": c.primary,
     "--accent": c.accent,
+    "--accent-soft": c.accentSoft,
     "--hot": c.hot,
-    "--sunny": c.sunny,
-    "--highlight": c.highlight,
-    "--panel": c.panel,
-    "--panel-text": c.panelText,
-    "--panel-accent": c.panelAccent,
     "--bar-fill": t.barFill,
+    "--bar-track": t.barTrack,
     "--bar-pledged": t.barPledged,
     "--f-title": `"${t.fonts.title}", system-ui, sans-serif`,
     "--f-label": `"${t.fonts.label}", system-ui, sans-serif`,
@@ -50,7 +47,7 @@ export function applyTheme(t: Theme) {
   };
   const root = document.documentElement;
   for (const [k, v] of Object.entries(vars)) root.style.setProperty(k, v);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", c.base);
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", c.primary);
 }
 
 export type { Theme };
